@@ -1,0 +1,24 @@
+Day 23 · verify · nhánh av · MSSV 2A202603999
+1. Code
+  OK    tệp given (runner, tracker, mô phỏng, test, metric) khớp bản gốc
+  OK    pytest: 24 passed in 0.60s
+  OK    7 TODO gọi được
+2. Kết quả
+  OK    MSSV và seed khớp
+  OK    đủ thí nghiệm A, B, C
+  OK    dự đoán A ghi trước lần chạy đầu (1 lần chạy)
+  OK    dự đoán B ghi trước lần chạy đầu (1 lần chạy)
+  OK    dự đoán C ghi trước lần chạy đầu (1 lần chạy)
+  OK    dự đoán D ghi trước lần chạy đầu (1 lần chạy)
+3. Ngưỡng (WARN, không phải FAIL)
+  OK    HOTA eval của cấu hình chọn ở C = 0.5911 (ngưỡng >= 0.45)
+  OK    IDSW eval của cấu hình chọn ở C = 21.0 (ngưỡng <= 40)
+4. Báo cáo
+  OK    báo cáo 2A202603999_LeKhanhCuong.md
+5. Chạy lại (tái lập)
+  OK    A tái lập khớp (12 cấu hình)
+  OK    B tái lập khớp (10 cấu hình)
+  OK    C tái lập khớp (9 cấu hình)
+  OK    D --final tái lập khớp (HOTA eval)
+
+Kết quả: 0 FAIL · 0 WARN · 16 OK

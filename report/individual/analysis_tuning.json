@@ -1,0 +1,58 @@
+{
+  "configuration": "C-chosen",
+  "split": "tuning",
+  "densities": {
+    "normal": {
+      "seeds": [
+        568132,
+        384454,
+        890538,
+        295918
+      ],
+      "matched_update_gap_histogram": {
+        "1": 6318,
+        "2": 1388,
+        "3": 383,
+        "4": 128,
+        "5": 38,
+        "6": 16,
+        "7": 13,
+        "8": 7,
+        "9": 4,
+        "10": 1,
+        "11": 1
+      },
+      "oru_eligible_updates": 1979,
+      "oru_eligible_gap_median_steps": 2.0,
+      "candidate_rows": 11701,
+      "fraction_rows_at_most_one_candidate": 0.9394068883001453,
+      "fraction_nonempty_rows_exactly_one_candidate": 0.9073444851019341
+    },
+    "dense": {
+      "seeds": [
+        568132,
+        384454,
+        890538,
+        295918
+      ],
+      "matched_update_gap_histogram": {
+        "1": 6680,
+        "2": 1589,
+        "3": 447,
+        "4": 138,
+        "5": 46,
+        "6": 25,
+        "7": 3,
+        "8": 6,
+        "9": 5,
+        "10": 5,
+        "11": 2
+      },
+      "oru_eligible_updates": 2266,
+      "oru_eligible_gap_median_steps": 2.0,
+      "candidate_rows": 12874,
+      "fraction_rows_at_most_one_candidate": 0.9290818704365388,
+      "fraction_nonempty_rows_exactly_one_candidate": 0.8890104546559688
+    }
+  }
+}
